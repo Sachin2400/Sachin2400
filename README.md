@@ -3,7 +3,7 @@
   <tr>
     <td width="80%" valign="top">
       <!-- Dynamic Glowing Banner Header -->
-      <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,163a6b,f5c542&height=180&section=header&text=Sachin%20Choudhary&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%E2%80%A2%20SQL%20%26%20Business%20Intelligence&descSize=18&descAlignY=65&descColor=f5c542" alt="Sachin Choudhary Header Banner" width="100%" />
+      <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,163a6b,f5c542&height=180&section=header&text=Sachin%20Choudhary&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analytics%20%7C%20SQL%20%7C%20Business%20Intelligence&descSize=18&descAlignY=65&descColor=f5c542" alt="Sachin Choudhary Header Banner" width="100%" />
     </td>
     <td width="20%" align="center" valign="middle">
       <img src="assets/photo.png" alt="Sachin Choudhary" width="180" style="border-radius: 70%; border: 2px solid #f5c542;" />
